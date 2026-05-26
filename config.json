@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "uploaderdalculate",
+        "uuid": 1049664,
+        "checksum": "v31zoi"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
